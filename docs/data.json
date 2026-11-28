@@ -1,10 +1,10 @@
 {
-  "total": 25,
+  "total": 26,
   "live": 2,
   "by_service": {
     "OpenAI Legacy": 16,
     "OpenAI Project": 3,
-    "DeepSeek": 1,
+    "DeepSeek": 2,
     "HuggingFace": 1,
     "Groq": 1,
     "OpenRouter": 1,
@@ -12,10 +12,11 @@
     "Anthropic": 1
   },
   "by_source": {
-    "sourcegraph": 25
+    "sourcegraph": 26
   },
   "timeline": {
-    "2026-07-08": 25
+    "2026-07-08": 25,
+    "2026-11-28": 1
   },
-  "updated": "2026-11-28T22:30:06.969956"
+  "updated": "2026-11-28T23:40:41.101054"
 }
