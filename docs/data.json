@@ -1,24 +1,22 @@
 {
-  "total": 30,
-  "live": 3,
+  "total": 26,
+  "live": 2,
   "by_service": {
-    "OpenAI Legacy": 16,
+    "OpenAI Legacy": 17,
     "OpenAI Project": 3,
-    "OpenRouter": 2,
-    "DeepSeek": 2,
-    "Google Gemini": 2,
-    "GitHub PAT": 1,
-    "xAI Grok": 1,
+    "DeepSeek": 1,
     "HuggingFace": 1,
     "Groq": 1,
+    "OpenRouter": 1,
+    "Google Gemini": 1,
     "Anthropic": 1
   },
   "by_source": {
-    "sourcegraph": 30
+    "sourcegraph": 26
   },
   "timeline": {
     "2026-07-08": 25,
-    "2026-12-06": 5
+    "2026-12-06": 1
   },
-  "updated": "2026-12-06T13:00:11.982238"
+  "updated": "2026-12-06T20:47:05.541484"
 }
