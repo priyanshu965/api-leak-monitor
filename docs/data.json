@@ -4,11 +4,11 @@
   "by_service": {
     "OpenAI Legacy": 16,
     "OpenAI Project": 3,
-    "Google Gemini": 2,
-    "DeepSeek": 1,
+    "DeepSeek": 2,
     "HuggingFace": 1,
     "Groq": 1,
     "OpenRouter": 1,
+    "Google Gemini": 1,
     "Anthropic": 1
   },
   "by_source": {
@@ -19,5 +19,5 @@
     "2026-07-08": 25,
     "2026-12-17": 1
   },
-  "updated": "2026-12-17T13:14:32.259681"
+  "updated": "2026-12-17T14:05:51.568390"
 }
